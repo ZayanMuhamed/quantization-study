@@ -1,0 +1,4 @@
+speedup 5.75x (need at least 1.3): True
+size ratio 3.98x (need at least 1.5): True
+macro-F1 drop 0.08 points (need at most 1.0): True
+speed file used: speed_run2.csv
